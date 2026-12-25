@@ -9,6 +9,7 @@ LINE = (
 
 
 def main() -> None:
+    assert 1 <= len(LINE) <= 160, "entry must be 1-160 characters"
     output_path = Path("/output/entry.txt")
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(LINE + "\n", encoding="utf-8")
